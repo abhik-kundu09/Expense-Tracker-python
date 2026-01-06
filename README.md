@@ -1,9 +1,9 @@
-💰 Personal Expense Tracker (Python)
+# 💰 Personal Expense Tracker (Python)
 
 A simple console-based Personal Expense Tracker built using Python.
 This project helps users record daily expenses, view all expense entries, and calculate total spending in an easy and interactive way.
 
-📌 About the Project
+## 📌 About the Project
 
 Managing daily expenses is an important habit for financial awareness.
 This Personal Expense Tracker allows users to:
@@ -18,7 +18,7 @@ Exit the application safely
 
 The project is beginner-friendly and demonstrates the use of Python fundamentals such as lists, dictionaries, loops, and conditional statements.
 
-⚙️ Features
+## ⚙️ Features
 
 📥 Add Expense – Record an expense with detailed information
 
@@ -28,7 +28,7 @@ The project is beginner-friendly and demonstrates the use of Python fundamentals
 
 ❌ Exit Option – Safely exit the application
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Language: Python
 
@@ -42,7 +42,7 @@ Conditional statements
 
 User input handling
 
-▶️ How the Program Works
+## ▶️ How the Program Works
 
 The program starts by displaying a menu with four options.
 
