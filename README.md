@@ -20,52 +20,52 @@ The project is beginner-friendly and demonstrates the use of Python fundamentals
 
 ## ⚙️ Features
 
-📥 Add Expense – Record an expense with detailed information
+ 📥 Add Expense – Record an expense with detailed information
 
-📋 View All Expenses – Display all expenses entered so far
+ 📋 View All Expenses – Display all expenses entered so far
 
-💵 View Total Spending – Calculate and show total amount spent
+ 💵 View Total Spending – Calculate and show total amount spent
 
 ❌ Exit Option – Safely exit the application
 
 ## 🛠️ Technologies Used
 
-Language: Python
+ Language: Python
 
-#Concepts Used:
+ Concepts Used:
 
-Lists & Dictionaries
+ Lists & Dictionaries
 
-While loop
+ While loop
 
-Conditional statements
+ Conditional statements
 
-User input handling
+ User input handling
 
 ## ▶️ How the Program Works
 
-The program starts by displaying a menu with four options.
+ The program starts by displaying a menu with four options.
 
-The user selects an option by entering a number.
+ The user selects an option by entering a number.
 
-Based on the choice:
+ Based on the choice:
 
-Add Expense:
+ Add Expense:
 
-User enters date, category, description, and amount
+   User enters date, category, description, and amount
 
-Data is stored as a dictionary inside a list
+   Data is stored as a dictionary inside a list
 
-View All Expenses:
+ View All Expenses:
 
-Displays all stored expenses in a readable format
+  Displays all stored expenses in a readable format
 
-View Total Spent:
+ View Total Spent:
 
-Iterates through the list and calculates the total amount
+  Iterates through the list and calculates the total amount
 
-Exit:
+ Exit:
 
-Ends the program execution
+  Ends the program execution
 
-The menu keeps repeating until the user chooses to exit.
+ The menu keeps repeating until the user chooses to exit.
